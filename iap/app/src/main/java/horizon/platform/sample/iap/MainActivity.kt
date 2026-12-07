@@ -50,7 +50,7 @@ class MainActivity : ComponentActivity() {
     get() =
         throw IllegalStateException(
             "Please set your APPLICATION_ID. " +
-                "Follow the instructions at https://developers.meta.com/horizon/documentation/android-apps/ps-setup-kotlin/ " +
+                "Follow the instructions at https://developers.meta.com/vr/documentation/android-apps/ps-setup-kotlin/ " +
                 "to create and retrieve your application ID.",
         )
 

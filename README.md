@@ -8,9 +8,9 @@
 # VR Platform SDK — Android Sample Apps
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Meta Quest](https://img.shields.io/badge/Meta_Quest-Developer-1877F2)](https://developers.meta.com/horizon/)
+[![Meta Quest](https://img.shields.io/badge/Meta_Quest-Developer-1877F2)](https://developers.meta.com/vr/)
 
-Standalone Android sample apps demonstrating each [VR Platform SDK](https://developers.meta.com/horizon/documentation/android-apps/ps-setup-kotlin/) API.
+Standalone Android sample apps demonstrating each [VR Platform SDK](https://developers.meta.com/vr/documentation/android-apps/ps-setup-kotlin/) API.
 
 ## What is this?
 
@@ -22,8 +22,8 @@ These samples are designed for **third-party developers** building apps for the 
 
 - **Android Studio** Ladybug or later (AGP 9.0+)
 - **JDK 11** or later
-- **Meta Quest device** with [Developer Mode](https://developers.meta.com/horizon/documentation/native/android/mobile-device-setup/) enabled
-- **Application ID** — follow the [setup guide](https://developers.meta.com/horizon/documentation/android-apps/ps-setup-kotlin/) to create your app and obtain your Application ID
+- **Meta Quest device** with [Developer Mode](https://developers.meta.com/vr/documentation/native/android/mobile-device-setup/) enabled
+- **Application ID** — follow the [setup guide](https://developers.meta.com/vr/documentation/android-apps/ps-setup-kotlin/) to create your app and obtain your Application ID
 
 ## Getting started
 
