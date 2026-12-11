@@ -11,12 +11,12 @@
     "AGENTS.md"
   ],
   "mcp": {
-    "hzdb": {
+    "metavr": {
       "type": "local",
       "command": [
         "npx",
         "-y",
-        "@meta-quest/hzdb",
+        "metavr@latest",
         "mcp",
         "server"
       ],
